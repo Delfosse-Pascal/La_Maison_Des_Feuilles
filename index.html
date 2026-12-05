@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Maison des Feuilles</title>
+  <link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+  <link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+  <link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+  <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/couleurs.js" defer></script>
+  <style>
+    :root {
+      --ink: #f7efe2;
+      --paper: #fff8eb;
+      --night: #171616;
+      --brick: #8e2f28;
+      --moss: #6f7a4a;
+      --gold: #d6a84f;
+      --shadow: rgba(0, 0, 0, 0.36);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        linear-gradient(115deg, rgba(23, 22, 22, 0.88), rgba(30, 33, 28, 0.78)),
+        url("La%20Maison%20des%20Feuilles%20(Mark%20Z.%20DanielewskI).jpg") center/cover fixed;
+    }
+
+    main {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 42px 18px;
+    }
+
+    .frame {
+      width: min(1060px, 100%);
+      display: grid;
+      grid-template-columns: minmax(210px, 330px) 1fr;
+      gap: 30px;
+      padding: clamp(18px, 3vw, 34px);
+      border: 1px solid rgba(247, 239, 226, 0.35);
+      border-radius: 8px;
+      background: rgba(20, 18, 17, 0.76);
+      box-shadow: 0 28px 80px var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .cover {
+      align-self: start;
+      overflow: hidden;
+      border-radius: 6px;
+      border: 1px solid rgba(214, 168, 79, 0.55);
+      background: #111;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.42);
+    }
+
+    .cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 5rem);
+      line-height: 0.95;
+      font-weight: 700;
+      color: var(--paper);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: #dacdb7;
+      font-size: clamp(1rem, 1.6vw, 1.28rem);
+      line-height: 1.55;
+    }
+
+    .read-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: min(100%, 430px);
+      min-height: 74px;
+      padding: 18px 26px;
+      border-radius: 8px;
+      color: #211b16;
+      background: linear-gradient(135deg, var(--gold), #f3ddb0);
+      box-shadow: 0 14px 30px rgba(214, 168, 79, 0.22);
+      font: 700 1.18rem/1.2 Arial, Helvetica, sans-serif;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0;
+      transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+    }
+
+    .read-button:hover,
+    .read-button:focus-visible {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow: 0 18px 36px rgba(214, 168, 79, 0.3);
+      outline: none;
+    }
+
+    .text-panel {
+      display: grid;
+      gap: 17px;
+      padding: clamp(18px, 2.4vw, 28px);
+      border-radius: 8px;
+      color: #251d17;
+      background:
+        linear-gradient(90deg, rgba(142, 47, 40, 0.08), transparent 18%),
+        var(--paper);
+      box-shadow: inset 0 0 0 1px rgba(91, 58, 42, 0.13);
+    }
+
+    .text-panel h2,
+    .text-panel h3 {
+      margin: 0;
+      color: #60241f;
+      font-family: Arial, Helvetica, sans-serif;
+      letter-spacing: 0;
+    }
+
+    .text-panel h2 {
+      font-size: clamp(1.3rem, 2.2vw, 2rem);
+    }
+
+    .text-panel h3 {
+      margin-top: 8px;
+      font-size: 1.05rem;
+      color: #52602f;
+    }
+
+    .text-panel p {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .text-panel ul,
+    .text-panel ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      line-height: 1.65;
+    }
+
+    .text-panel li + li {
+      margin-top: 7px;
+    }
+
+    strong {
+      color: #54221c;
+    }
+
+    .social-menu {
+      width: fit-content !important;
+      max-width: calc(100% - 24px);
+      overflow: visible !important;
+    }
+
+    .social-menu ul {
+      display: flex !important;
+      flex-wrap: wrap;
+      justify-content: center !important;
+      max-width: 100%;
+    }
+
+    body > header,
+    body > header .menu {
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+    }
+
+    body > header .menu ul {
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(116px, 1fr));
+      justify-content: center !important;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    body > header .menu ul li {
+      min-width: 0;
+      margin: 0 !important;
+    }
+
+    body > header .menu ul li a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: normal;
+      text-align: center;
+    }
+
+    @media (max-width: 820px) {
+      main {
+        place-items: stretch;
+      }
+
+      .frame {
+        grid-template-columns: 1fr;
+      }
+
+      .cover {
+        width: min(260px, 72vw);
+        justify-self: center;
+      }
+
+      .read-button {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .social-menu {
+        width: calc(100% - 24px) !important;
+      }
+
+      .social-menu ul {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+      }
+
+      body > header .menu ul {
+        grid-template-columns: 1fr;
+      }
+
+      body > header .menu ul li {
+        width: auto !important;
+      }
+
+      body > header .menu ul li a {
+        min-height: 52px;
+        padding: 10px 12px;
+        overflow-wrap: anywhere;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="social-menu" aria-label="Menu social">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+  </nav>
+
+  <header></header>
+
+  <main>
+    <section class="frame" aria-labelledby="title">
+      <aside class="cover" aria-label="Couverture du livre">
+        <img src="La%20Maison%20des%20Feuilles%20(Mark%20Z.%20DanielewskI).jpg" alt="Couverture de La Maison des Feuilles">
+      </aside>
+
+      <div class="content">
+        <div class="book-heading">
+          <h1 id="title">La Maison des Feuilles</h1>
+          <p class="subtitle">Mark Z. Danielewski</p>
+        </div>
+
+        <a class="read-button" href="lecteur.html" target="_blank" rel="noopener">Lire le PDF</a>
+
+        <article class="text-panel">
+          <h2>Un roman-labyrinthe devenu culte</h2>
+          <p><strong>La Maison des Feuilles</strong> (<em>House of Leaves</em>) de Mark Z. Danielewski est célèbre pour sa structure typographique déroutante, ses récits enchâssés et son mélange d’horreur, de métaphysique et de critique universitaire. C’est l’un des rares livres qui se lisent autant avec les yeux qu’avec l’esprit : un objet littéraire non identifié, exigeant, fascinant et profondément immersif.</p>
+
+          <h3>De quoi parle La Maison des Feuilles ?</h3>
+          <p>Le roman repose sur trois niveaux narratifs principaux :</p>
+          <ul>
+            <li><strong>Le Navidson Record</strong> : un documentaire, peut-être fictif, tourné par Will Navidson, photojournaliste, qui découvre que sa maison en Virginie est plus grande à l’intérieur qu’à l’extérieur. Elle génère des couloirs impossibles, mouvants, obscurs et potentiellement vivants.</li>
+            <li><strong>Le manuscrit de Zampanò</strong> : un vieil homme aveugle compile une étude universitaire sur ce film, truffée de notes, de références, de théories et de passages barrés, notamment autour du Minotaure.</li>
+            <li><strong>Johnny Truant</strong> : un jeune tatoueur de Los Angeles trouve le manuscrit après la mort de Zampanò et sombre peu à peu dans la paranoïa en le lisant.</li>
+          </ul>
+          <p>Ces récits s’entrecroisent, se contredisent parfois, et créent une expérience où la forme devient le sens : pages presque vides, textes en spirale, polices différentes, notes de bas de page interminables, collages, codes et fausses pistes.</p>
+
+          <h3>Thèmes majeurs</h3>
+          <ul>
+            <li><strong>Perception et réalité</strong> : le roman questionne ce qui est vrai, ce qui est perçu, et la manière dont le texte manipule le lecteur.</li>
+            <li><strong>Labyrinthe et infini</strong> : la maison devient un espace mouvant, métaphore de l’inconscient, du trauma ou du texte lui-même.</li>
+            <li><strong>Folie et décomposition mentale</strong> : Johnny perd pied, Navidson s’obsède, Zampanò efface ses propres théories.</li>
+            <li><strong>Métatextualité</strong> : le livre commente la critique, la fiction, le cinéma et les codes universitaires.</li>
+          </ul>
+
+          <h3>Résumé rapide de l’intrigue</h3>
+          <ol>
+            <li>La famille Navidson emménage dans une maison en Virginie.</li>
+            <li>Une nouvelle pièce apparaît, puis un couloir noir, immense, froid, sans fin.</li>
+            <li>Navidson organise des expéditions pour explorer cet espace impossible.</li>
+            <li>Le documentaire qui en résulte devient objet d’étude.</li>
+            <li>Johnny Truant découvre ce manuscrit et sa vie se délite.</li>
+          </ol>
+
+          <h3>Pourquoi ce livre est-il culte ?</h3>
+          <ul>
+            <li>C’est un roman ergodique : il faut physiquement naviguer dans le texte.</li>
+            <li>Il mélange horreur, postmodernisme, critique universitaire et fiction documentaire.</li>
+            <li>Il crée une expérience sensorielle, parfois angoissante, parfois brillante.</li>
+            <li>Il a inspiré une communauté de lecteurs qui traquent indices, codes et interprétations.</li>
+          </ul>
+
+          <h3>Éditions françaises</h3>
+          <ul>
+            <li><strong>Denoël, 2002</strong> : première traduction par Christophe Claro.</li>
+            <li><strong>Monsieur Toussaint Louverture, 2022</strong> : édition très soignée, 1,26 kg, avec une mise en page fidèle à l’original.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
